@@ -88,3 +88,10 @@ does not provide durable storage for these files, so they may be lost when the
 app restarts or redeploys. Use sample data for a demo; do not use this setup for
 important or sensitive data or as a production account system.
 
+## 🖥️ Static Web Preview (GitHub Pages)
+
+The [static preview](https://walkman2006.github.io/LLM-Benchmark/) provides a
+clickable sample-data leaderboard. GitHub Pages cannot run the Python app, so
+uploads, recommendations, accounts, and saved history are available only when
+the Streamlit app is running on a Python hosting service.
+
