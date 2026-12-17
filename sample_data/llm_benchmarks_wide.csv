@@ -1,0 +1,13 @@
+model,provider,license,MMLU_Pro,GSM8K,MATH_Benchmark,HumanEval,GPQA,IFEval,Latency_ms,Cost_per_1M_Tokens
+Claude 3.5 Sonnet,Anthropic,Proprietary,78.2,96.4,78.3,92.0,65.0,88.0,42.5,9.00
+GPT-4o,OpenAI,Proprietary,72.6,95.8,76.6,90.2,53.6,84.3,38.2,7.50
+Gemini 1.5 Pro,Google,Proprietary,73.3,91.7,67.7,84.1,58.5,86.0,46.1,5.25
+Llama-3.1-405B,Meta,Open-Weights,73.3,96.8,73.8,89.0,51.1,87.5,68.4,4.00
+Qwen2.5-72B,Alibaba,Open-Weights,71.6,95.6,83.1,86.4,49.2,84.1,35.0,1.20
+DeepSeek-V2.5,DeepSeek,Open-Weights,68.5,93.2,75.1,87.2,46.8,82.5,33.5,0.70
+Mistral Large 2,Mistral,Proprietary,70.1,91.2,68.0,84.5,47.0,81.4,44.0,5.00
+Claude 3.5 Haiku,Anthropic,Proprietary,65.4,88.9,62.5,75.9,41.6,79.2,18.5,2.00
+GPT-4o-mini,OpenAI,Proprietary,62.8,87.0,70.2,87.2,40.2,79.7,16.2,0.38
+Llama-3.1-70B,Meta,Open-Weights,66.4,95.1,68.0,80.5,41.7,82.0,24.8,0.90
+Llama-3.1-8B,Meta,Open-Weights,48.3,84.5,51.9,62.2,32.8,73.4,12.0,0.20
+Gemini 1.5 Flash,Google,Proprietary,60.5,86.0,63.3,74.3,39.5,78.9,15.8,0.25
