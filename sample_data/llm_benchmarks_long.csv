@@ -1,0 +1,41 @@
+model,benchmark,category,score,provider
+Claude 3.5 Sonnet,MMLU_Pro,Knowledge,78.2,Anthropic
+Claude 3.5 Sonnet,GSM8K,Math,96.4,Anthropic
+Claude 3.5 Sonnet,HumanEval,Coding,92.0,Anthropic
+Claude 3.5 Sonnet,GPQA,Reasoning,65.0,Anthropic
+Claude 3.5 Sonnet,IFEval,Instruction Following,88.0,Anthropic
+GPT-4o,MMLU_Pro,Knowledge,72.6,OpenAI
+GPT-4o,GSM8K,Math,95.8,OpenAI
+GPT-4o,HumanEval,Coding,90.2,OpenAI
+GPT-4o,GPQA,Reasoning,53.6,OpenAI
+GPT-4o,IFEval,Instruction Following,84.3,OpenAI
+Gemini 1.5 Pro,MMLU_Pro,Knowledge,73.3,Google
+Gemini 1.5 Pro,GSM8K,Math,91.7,Google
+Gemini 1.5 Pro,HumanEval,Coding,84.1,Google
+Gemini 1.5 Pro,GPQA,Reasoning,58.5,Google
+Gemini 1.5 Pro,IFEval,Instruction Following,86.0,Google
+Llama-3.1-405B,MMLU_Pro,Knowledge,73.3,Meta
+Llama-3.1-405B,GSM8K,Math,96.8,Meta
+Llama-3.1-405B,HumanEval,Coding,89.0,Meta
+Llama-3.1-405B,GPQA,Reasoning,51.1,Meta
+Llama-3.1-405B,IFEval,Instruction Following,87.5,Meta
+Qwen2.5-72B,MMLU_Pro,Knowledge,71.6,Alibaba
+Qwen2.5-72B,GSM8K,Math,95.6,Alibaba
+Qwen2.5-72B,HumanEval,Coding,86.4,Alibaba
+Qwen2.5-72B,GPQA,Reasoning,49.2,Alibaba
+Qwen2.5-72B,IFEval,Instruction Following,84.1,Alibaba
+DeepSeek-V2.5,MMLU_Pro,Knowledge,68.5,DeepSeek
+DeepSeek-V2.5,GSM8K,Math,93.2,DeepSeek
+DeepSeek-V2.5,HumanEval,Coding,87.2,DeepSeek
+DeepSeek-V2.5,GPQA,Reasoning,46.8,DeepSeek
+DeepSeek-V2.5,IFEval,Instruction Following,82.5,DeepSeek
+GPT-4o-mini,MMLU_Pro,Knowledge,62.8,OpenAI
+GPT-4o-mini,GSM8K,Math,87.0,OpenAI
+GPT-4o-mini,HumanEval,Coding,87.2,OpenAI
+GPT-4o-mini,GPQA,Reasoning,40.2,OpenAI
+GPT-4o-mini,IFEval,Instruction Following,79.7,OpenAI
+Llama-3.1-8B,MMLU_Pro,Knowledge,48.3,Meta
+Llama-3.1-8B,GSM8K,Math,84.5,Meta
+Llama-3.1-8B,HumanEval,Coding,62.2,Meta
+Llama-3.1-8B,GPQA,Reasoning,32.8,Meta
+Llama-3.1-8B,IFEval,Instruction Following,73.4,Meta
