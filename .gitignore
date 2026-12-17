@@ -1,0 +1,16 @@
+# Python environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local database and uploaded user data
+dsv_llm_analytics.db
+dsv_llm_analytics.db-*
+user_data/
+
+# Local/duplicate project files
+unzipped/
+files.zip
+
+# Local secrets
+.streamlit/secrets.toml
